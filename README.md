@@ -32,7 +32,11 @@
 - **US healthcare SaaS** — Led a phased .NET Framework → .NET Core migration for a clinic platform.
 - **Manufacturing** — Handled schema differences in .NET APIs while legacy FoxPro clients stayed in use.
 
-### <img src="./assets/section-5.svg" alt="" align="absmiddle"> Away from the keyboard
+### <img src="./assets/section-5.svg" alt="" align="absmiddle"> Beyond the keyboard
 
-- Backpacked around the world.
-- Volunteered with **Helping Overcome Obstacles Peru (HOOP)**.
+- 🐉 **Dragon boating** — My amateur team finished fourth in Taipei City.
+- 🏓 **Table tennis** — Played on my school team. Still playing more than 20 years later.
+- 🎾 **Pickleball & tennis** — Recently picked up both.
+- 🎒 **Solo backpacking** — Spent over 10 months exploring Central and South America on my own in 2014.
+- 🐧 **Travel** — Backpacked around the world. Visited Antarctica.
+- 🌎 **Volunteering** — Worked with Helping Overcome Obstacles Peru (HOOP).
