@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 180" width="900" height="180" role="img" aria-labelledby="t"><title id="t">Tony’s workbench — a terminal, a little house and a soldered board at dusk</title>
+<defs>
+ <linearGradient id="bg"><stop stop-color="#102435"/><stop offset="1" stop-color="#1c3a48"/></linearGradient>
+ <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#535389"/><stop offset=".6" stop-color="#de7971"/><stop offset="1" stop-color="#ffbe81"/></linearGradient>
+ <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.2" fill="#8dc2c9" opacity=".15"/></pattern>
+ <g id="key"><rect width="6" height="4" rx="1" fill="#99b3bc"/></g>
+ <g id="slot"><path d="M0 0h12m6 0h3" stroke="#89ddc3" stroke-width="3"/></g>
+ <g id="star" stroke="#ffd58a" stroke-width="2"><path d="M0-5v10M-5 0H5"/></g>
+</defs>
+<rect width="900" height="180" rx="12" fill="url(#bg)"/><rect width="900" height="180" rx="12" fill="url(#dots)"/>
+<g fill="#7fdfc5" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="2.8"><text x="36" y="49">~/TONY427</text></g>
+<text x="32" y="109" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="700" font-size="50" letter-spacing="-2.2" fill="#fff4da">Tony’s workbench</text>
+<g fill="none" stroke-width="3"><path d="M37 135l9 7-9 7" stroke="#ffaf70"/><path d="M54 148h15" stroke="#7fdfc5"/><path d="M82 144h145" stroke="#39616e" stroke-dasharray="3 5"/></g>
+<rect x="698" y="12" width="167" height="121" rx="4" fill="#0d1e31"/><rect x="705" y="19" width="153" height="104" fill="url(#dusk)"/>
+<circle cx="807" cy="63" r="19" fill="#ffe4a6"/><path d="M705 73l28-25 44 39 20-16 15 13 24-28 22 16v51H705Z" fill="#71496b"/>
+<path d="M705 96h9V84h24v14h10V70h6V49h3V39h2V49h4V70h5v28h14V82h15v13h9V80h15v12h9V70h7v-7h5v7h7v16h9v37H705Z" fill="#303853"/>
+<path d="M716 90h12m24-15h10m-10 7h10m-10 7h10m24 0h6m19 0h7m17-12h8" stroke="#f0a673" stroke-width="3" stroke-dasharray="3 3"/>
+<path d="M780 18v106M703 108h156" stroke="#132737" stroke-width="5"/>
+<g fill="#ffc288"><circle cx="721" cy="33" r="1.5"/><circle cx="744" cy="26" r="1.5"/><circle cx="810" cy="29" r="1.4"/><circle cx="843" cy="40" r="1.5"/></g>
+<path d="M440 146h436v10H440Z" fill="#bb725a"/><rect x="440" y="146" width="436" height="4" fill="#ffb476"/><path d="M459 156h14v24h-14zm384 0h14v24h-14z" fill="#14202e"/>
+<path d="M545 135c-12-36 44-33 65-9 16 18 81-15 122 14" fill="none" stroke="#8ad4c4" stroke-width="3"/>
+<path d="M598 108h29v27l14 6h-58l15-6Z" fill="#7595a3"/><rect x="530" y="30" width="165" height="94" rx="7" fill="#7397a2"/><rect x="533" y="33" width="159" height="87" rx="5" fill="#091c2c"/>
+<rect x="539" y="39" width="147" height="74" rx="3" fill="#193648"/><path d="M539 50h147" stroke="#45596a"/>
+<circle fill="#fa916e" cx="546" cy="45" r="2"/><circle fill="#ffe0a0" cx="553" cy="45" r="2"/><circle fill="#78dbb4" cx="560" cy="45" r="2"/>
+<g fill="none" stroke-width="3"><path d="M549 60l4 3-4 3m11-3h30m-31 10h17m5 0h29m-50 9h30m-30 10h12m6 0h18" stroke="#76dbc1"/><path d="M595 63h11m-11 19h13m-61 20h10" stroke="#ffb477"/>
+<path d="M624 78l24-19 24 19m-42-4v26h36V74" stroke="#f4efce"/><path d="M644 100V86h9v14" stroke="#faad6c"/></g>
+<rect x="547" y="139" width="123" height="7" rx="2" fill="#517784"/><path d="M552 141h109" stroke="#abc0bd" stroke-width="3" stroke-dasharray="6 3"/>
+<g transform="translate(472 118)"><rect width="30" height="28" rx="4" fill="#e48461"/><rect y="3" width="30" height="4" fill="#ffb377"/><path d="M16 0Q-5-2-6-23Q16-21 16 0M17 0Q9-26 25-36Q34-23 17 0M19 0Q24-20 45-20Q42-2 19 0" fill="#77c4a2"/><path d="M16 0L4-12m14 12 5-22m-3 22 13-12" stroke="#2c7a73" stroke-width="2"/></g>
+<g transform="translate(694 113)"><rect width="76" height="33" rx="4" fill="#123344" stroke="#437889" stroke-width="2"/><use xlink:href="#slot" x="9" y="10"/><use xlink:href="#slot" x="9" y="23"/><path d="M45 10h20m-20 13h20" stroke="#ffb878" stroke-dasharray="3 4" stroke-width="3"/></g>
+<path d="M789 118h34v21q0 7-7 7h-20q-7 0-7-7Z" fill="#ffdea2"/><path d="M823 122c17-4 17 17 0 14" fill="none" stroke="#ffdea2" stroke-width="4"/><path d="M802 138l-5-5 5-5m7 0 5 5-5 5" fill="none" stroke="#a55746" stroke-width="2"/>
+<use xlink:href="#star" x="485" y="54"/><use xlink:href="#star" x="512" y="27"/><circle cx="511" cy="72" r="2" fill="#9ae6c1"/>
+</svg>
