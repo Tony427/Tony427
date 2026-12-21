@@ -11,7 +11,7 @@
 
 ### <img src="./assets/section-2.svg" alt="" align="absmiddle"> AI tools & open source
 
-[![OpenAB #1652](https://img.shields.io/github/pulls/detail/state/openabdev/openab/1652?style=flat-square&label=OpenAB%20%231652)](https://github.com/openabdev/openab/pull/1652) [![Hitachi #131](https://img.shields.io/github/pulls/detail/state/qqaatw/JciHitachiHA/131?style=flat-square&label=Hitachi%20%23131)](https://github.com/qqaatw/JciHitachiHA/pull/131) [![Library #49](https://img.shields.io/github/pulls/detail/state/qqaatw/LibJciHitachi/49?style=flat-square&label=Library%20%2349)](https://github.com/qqaatw/LibJciHitachi/pull/49)
+[![OpenAB #1652](https://img.shields.io/github/pulls/detail/state/openabdev/openab/1652?style=flat-square&label=OpenAB%20%231652)](https://github.com/openabdev/openab/pull/1652) [![Hitachi integration](https://img.shields.io/github/v/release/Tony427/JciHitachiHA?style=flat-square&label=Hitachi%20integration)](https://github.com/Tony427/JciHitachiHA/releases) [![Hitachi library](https://img.shields.io/github/v/release/Tony427/LibJciHitachi?style=flat-square&label=Hitachi%20library)](https://github.com/Tony427/LibJciHitachi/releases)
 
 - **[OpenAB](https://github.com/openabdev/openab/pull/1652) · merged** — Connected Discord mentions to cloud agents via webhooks with [deduplication keys](https://github.com/openabdev/openab/blob/3ce156a76e2ed6c0be401dbadfa5ed2b2e7f541c/crates/oab-client/tests/e2e_forward.rs#L559-L577).
 - **[pi-advisor fork](https://github.com/Tony427/pi-advisor/commit/ce5fc9dc1f57da4e5e95774b2d82c57d5253e401)** — Exposed the consultation ID to the model so follow-ups stay in context.
